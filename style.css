@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: white;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+header {
+    display: flex;
+    padding: 10px;
+    background: linear-gradient(30deg, rgb(32, 102, 233), rgb(37, 34, 236), rgb(51, 19, 230), rgb(70, 39, 243));
+}
+
+.AI {
+    flex: 10%;
+    margin-right: 10px;
+    box-shadow: 0px 0px 10px 10px rgb(6, 87, 238);
+}
+
+.TG {
+    flex: 30%;
+}
+
+.TG h1 {
+    font-weight: bold;
+    color: white;
+}
+
+.TG h2 {
+    font-weight: bold;
+    color: rgb(248, 205, 15);
+}
+
+nav {
+    flex: 50%;
+    padding-top: 40px;
+}
+
+a {
+    text-decoration: none;
+    font-size: 19px;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    transition: 0.3s;
+
+
+}
+
+a:hover {
+    color: rgb(87, 250, 11);
+}
+
+main {
+    display: flex;
+}
+
+aside {
+    flex: 20%;
+    text-decoration: none;
+    font-size: 19px;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    line-height: 2;
+    background: linear-gradient(80deg, rgba(76, 125, 218, 0.753), rgb(52, 48, 236), rgba(36, 0, 240, 0.89), rgb(66, 35, 240));
+    padding: 20px;
+    min-height: 500px;
+}
+
+aside a:hover {
+    background: linear-gradient(80deg, rgba(255, 0, 0, 0.753), rgb(136, 255, 0), rgba(36, 0, 240, 0.89), rgb(255, 0, 34));
+}
+
+
+.main {
+    flex: 80%;
+    padding: 20px;
+    min-height: 500px;
+}
+
+.GT {
+    width: 1340px;
+    height: 400px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px 10px rgba(3, 28, 255, 0.74);
+}
+
+.tb {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 20px;
+    padding: 20px;
+}
+
+.img {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ffffff;
+    text-align: center;
+    box-shadow: 0px 0px 20px 10px rgb(16, 12, 241);
+}
+
+.so-diem {
+    color: red;
+    font-size: 20px;
+    font-weight: bold;
+}
+.img p{
+    font-size:18px;
+}
+
+.img h3 {
+    border: 1px solid #ffffff;
+    border-radius: 10px;
+    background-color: blue;
+    padding: 5px;
+    
+}
+footer{
+    display: flex;
+    padding: 15px;
+    font-weight: bold;
+    color:white;
+    background:  linear-gradient(80deg, rgb(1, 4, 10), rgba(0, 0, 0, 0.767), rgba(5, 2, 24, 0.555), rgb(3, 1, 14));
+}
+.M{
+    flex:25%;
+}
+.H{
+    flex:25%;
+}
+.B{
+    flex:25%;
+}
+.Bon{
+    flex:25%;
+}
